@@ -15,15 +15,8 @@ project:
       children:
         - file: KAL_A/KAL_A.ipynb
         - file: KAL_A/Sistem Persamaan Linier.ipynb
-    
+        - file: KAL_A/Matriks Augmentasi.ipynb
 site:
- nav:
-    - title: Home
-      url: index.md
-    - title: Materi
-      children:
-        - title: Aljabar Linier
-          url: KAL_A/KAL_A.ipynb
   template: book-theme
   # options:
   #   favicon: favicon.ico
